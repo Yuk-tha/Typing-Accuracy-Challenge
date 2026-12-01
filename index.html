@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Accuracy Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        <header class="header">
+            <h1>Type<span>Rush.</span></h1>
+            <p>Test your speed. Challenge your accuracy.</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Time Left</span>
+                <h2 id="timer">30s</h2>
+            </div>
+            <div class="stat-card">
+                <span>WPM</span>
+                <h2 id="wpm">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Accuracy</span>
+                <h2 id="accuracy">100%</h2>
+            </div>
+            <div class="stat-card">
+                <span>Errors</span>
+                <h2 id="errors">0</h2>
+            </div>
+        </section>
+
+        <section class="typing-section">
+            <div class="challenge-header">
+                <h3>Typing Challenge</h3>
+                <span id="status">Ready to start</span>
+            </div>
+
+            <div id="text-display" class="text-display">
+                Press the Start button to begin your typing challenge.
+            </div>
+
+            <textarea
+                id="typing-input"
+                placeholder="Start typing here..."
+                disabled
+                spellcheck="false"
+            ></textarea>
+
+            <div class="actions">
+                <button id="start-btn">Start Challenge</button>
+                <button id="restart-btn" class="secondary-btn">Restart</button>
+            </div>
+        </section>
+
+        <section id="result-panel" class="result-panel hidden">
+            <h2>Challenge Completed!</h2>
+            <p>Your typing performance</p>
+
+            <div class="result-stats">
+                <div>
+                    <span>Final WPM</span>
+                    <h3 id="final-wpm">0</h3>
+                </div>
+                <div>
+                    <span>Accuracy</span>
+                    <h3 id="final-accuracy">0%</h3>
+                </div>
+                <div>
+                    <span>Total Errors</span>
+                    <h3 id="final-errors">0</h3>
+                </div>
+            </div>
+
+            <button id="play-again-btn">Try Again</button>
+        </section>
+
+        <footer>
+            <p>Keep practicing. Every second counts!</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
